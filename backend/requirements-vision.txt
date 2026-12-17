@@ -1,0 +1,8 @@
+# Optional local semantic segmentation (CPU inference; model weights download on first use)
+# Install base requirements.txt first.
+torch>=2.2,<3.0
+transformers>=4.45,<6.0
+
+# Promptable segmentation (SAM 2 via Hugging Face Transformers)
+# Model weights are downloaded from Hugging Face on first use.
+transformers>=4.56,<5.0

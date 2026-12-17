@@ -1,0 +1,4 @@
+Smart Renovation v21 - Maximum Labor Price Estimate
+Base: v20 PDF and Photo Estimate OCR
+Changes: renovation estimate now uses only the maximum labor rate for each included work item; UI and PDF show a single labor amount and a single total estimate. Material calculations and all other features are preserved.
+Backend API: 2.7.0

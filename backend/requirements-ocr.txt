@@ -1,0 +1,2 @@
+# OCR wrapper. Install the Tesseract OCR application separately on Windows.
+pytesseract>=0.3.13,<1.0

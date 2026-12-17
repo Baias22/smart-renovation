@@ -1,0 +1,9 @@
+# Optional: local photorealistic inpainting. Install only on a compatible machine.
+# Install the matching PyTorch CUDA build separately from https://pytorch.org/get-started/locally/
+diffusers>=0.30,<1.0
+transformers>=4.45,<5.0
+accelerate>=0.34,<2.0
+safetensors>=0.4.5
+
+# Optional connector for a temporary free Kaggle Gradio worker (no paid API)
+gradio_client>=1.5,<2.0
